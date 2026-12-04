@@ -77,7 +77,8 @@ print("Predicted status:", lr.predict(new_student))   # 1 = Placed, 0 = Not plac
 ```
 
 ## Output:
-![the Logistic Regression Model to Predict the Placement Status of Student](sam.png)
+<img width="975" height="837" alt="image" src="https://github.com/user-attachments/assets/8be5d008-65ba-4c05-a021-cffcc3929969" />
+
 
 
 ## Result:
